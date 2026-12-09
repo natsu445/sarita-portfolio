@@ -1995,6 +1995,7 @@
 .vm img:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(24,24,26,.08)}
 .vm-cols2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
 .vm-cols2 .span2{grid-column:1/-1}
+.vm-pages{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}
 .vm-masonry{columns:3;column-gap:14px}
 .vm-masonry.c4{columns:4}
 .vm-masonry img{margin-bottom:14px;break-inside:avoid}
@@ -2009,6 +2010,7 @@
   .vm-masonry,.vm-masonry.c4{columns:2}
   .vm-scroll{grid-template-columns:1fr}
   .vm-frame{max-height:70vh}
+  .vm-pages{grid-template-columns:1fr 1fr}
 }
 @media(max-width:480px){.vm-cols2{grid-template-columns:1fr}}
 .section-note{max-width:62ch;margin:1.3rem 0 .4rem;color:var(--ink2);font-size:1rem;line-height:1.95}
@@ -2118,6 +2120,7 @@
         <button class="filter-btn" onclick="filterVisual('layout',this)">刊物・型錄・DM</button>
         <button class="filter-btn" onclick="filterVisual('visual',this)">主視覺・社群・EDM</button>
         <button class="filter-btn" onclick="filterVisual('print',this)">包裝印前</button>
+        <button class="filter-btn" onclick="filterVisual('photo',this)">攝影</button>
       </div>
 
       <article class="vproj reveal" id="p-catalog" data-cat="layout">
@@ -2132,14 +2135,17 @@
             <div class="ux-tags"><span class="ux-tag">多頁排版</span><span class="ux-tag">出版編排</span><span class="ux-tag">完稿</span></div>
           </div>
         </div>
-        <div class="vm vm-cols2">
-          <img src="images/visual-travel/01.jpg" alt="旅遊行程型錄 1" loading="lazy" />
-          <img src="images/visual-travel/02.jpg" alt="旅遊行程型錄 2" loading="lazy" />
-          <img src="images/visual-travel/03.jpg" alt="旅遊行程型錄 3" loading="lazy" />
-          <img src="images/visual-travel/04.jpg" alt="旅遊行程型錄 4" loading="lazy" />
-          <img src="images/visual-travel/05.jpg" alt="旅遊行程型錄 5" loading="lazy" />
-          <img src="images/visual-travel/06.jpg" alt="旅遊行程型錄 6" loading="lazy" />
+        <div class="vm vm-pages">
+          <img src="images/visual/travel-catalog/jiangnan-maple-01.jpg" alt="江南楓蟹趣 6 日 型錄" loading="lazy" data-gal="cat-jiangnan-maple" />
+          <img src="images/visual/travel-catalog/qingcheng-01.jpg" alt="傾城江南 型錄" loading="lazy" data-gal="cat-qingcheng" />
+          <img src="images/visual/travel-catalog/kansai-01.jpg" alt="關西秘境散策 型錄" loading="lazy" data-gal="cat-kansai" />
+          <img src="images/visual/travel-catalog/hubei-sakura-01.jpg" alt="湖北櫻花飛 型錄" loading="lazy" data-gal="cat-hubei" />
+          <img src="images/visual/travel-catalog/beijing-01.jpg" alt="北京新故事 型錄" loading="lazy" data-gal="cat-beijing" />
+          <img src="images/visual/travel-catalog/anpanman-01.jpg" alt="麵包超人天草海豚灣 型錄" loading="lazy" data-gal="cat-anpanman" />
+          <img src="images/visual/travel-catalog/jiangxi-01.jpg" alt="稱心江西 8 日 型錄" loading="lazy" data-gal="cat-jiangxi" />
+          <img src="images/visual/travel-catalog/jiangnan-water-01.jpg" alt="水色江南 5 日 型錄" loading="lazy" data-gal="cat-jiangnan-water" />
         </div>
+        <p class="vm-hint">點型錄可翻閱完整內頁</p>
       </article>
 
       <article class="vproj reveal" id="p-tvdm" data-cat="layout">
@@ -2154,12 +2160,33 @@
             <div class="ux-tags"><span class="ux-tag">單張主視覺</span><span class="ux-tag">賣點整合</span><span class="ux-tag">價格層級</span></div>
           </div>
         </div>
-        <div class="vm vm-cols2">
-          <img src="images/visual-travel/07.jpg" alt="旅遊 DM 1" loading="lazy" />
-          <img src="images/visual-travel/08.jpg" alt="旅遊 DM 2" loading="lazy" />
-          <img src="images/visual-travel/09.jpg" alt="旅遊 DM 3" loading="lazy" />
-          <img src="images/visual-travel/10.jpg" alt="旅遊 DM 4" loading="lazy" />
-          <img class="span2" src="images/visual-travel/11.jpg" alt="活動 banner" loading="lazy" />
+        <div class="vm vm-masonry c4">
+          <img src="images/visual/travel-dm/kundali-01.jpg" alt="韻味雲南 昆大麗 8 天 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/hunan-zunjue-01.jpg" alt="尊爵湖南 8 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/kundali-shangrila-01.jpg" alt="韻味雲南 昆大麗香格里拉 8 天 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/yunnan-seyou-01.jpg" alt="色誘雲南 8 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/shanxi-mongolia-01.jpg" alt="縱橫 8 日 山西＋內蒙 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/beijing-gudu-01.jpg" alt="古都之美 北京天津古北水鎮 6 天 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/hunan-xiumei-01.jpg" alt="秀媚湖南 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/jiangnan-xiaoyao-01.jpg" alt="逍遙江南 6 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/wudang-01.jpg" alt="俠骨丹心 太極武當山 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/jiangnan-sifang-01.jpg" alt="私房江南遊 6 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/xinjiang-xiangyu-01.jpg" alt="四月春 相遇北疆 12 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/beijing-story-01.jpg" alt="北京新故事 8 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/jiangnan-rapeseed-01.jpg" alt="百花齊放 江南千島油菜花 5 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/yunnan-01.jpg" alt="彩色畫板 深度 8 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/xinjiang-01.jpg" alt="天堂遺落的色彩 北疆 12 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/jiangnan-peach-01.jpg" alt="江南桃花源 4 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/hubei-ginkgo-01.jpg" alt="湖北楓銀杏 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/wuzhen-01.jpg" alt="枕水烏鎮 時尚上海 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/fujian-01.jpg" alt="印象福建 武夷山 廈門 8 日 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/jiangnan-sakura-01.jpg" alt="春舞櫻花 粉色江南 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/hubei-sakura-01.jpg" alt="湖北櫻花飛 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/kinmen-01.jpg" alt="閃耀金門 三天 DM" loading="lazy" />
+          <img src="images/visual/travel-dm/penghu-01.jpg" alt="COOL 夏澎湖 三天 DM" loading="lazy" />
+        </div>
+        <div class="vm vm-cols2" style="margin-top:14px;">
+          <img class="span2" src="images/visual/travel-dm/banner-01.jpg" alt="活動 banner" loading="lazy" />
         </div>
       </article>
 
@@ -2176,8 +2203,8 @@
           </div>
         </div>
         <div class="vm vm-cols2">
-          <img src="images/visual-ecom/08.jpg" alt="促銷 DM 1" loading="lazy" />
-          <img src="images/visual-ecom/09.jpg" alt="促銷 DM 2" loading="lazy" />
+          <img src="images/visual/promo-dm/01.jpg" alt="促銷 DM 1" loading="lazy" />
+          <img src="images/visual/promo-dm/02.jpg" alt="促銷 DM 2" loading="lazy" />
         </div>
       </article>
 
@@ -2194,12 +2221,12 @@
           </div>
         </div>
         <div class="vm vm-masonry">
-          <img src="images/visual-ecom/01.jpg" alt="商品主視覺 1" loading="lazy" />
-          <img src="images/visual-ecom/06.jpg" alt="商品主視覺 2" loading="lazy" />
-          <img src="images/visual-ecom/05.jpg" alt="商品主視覺 3" loading="lazy" />
-          <img src="images/visual-ecom/04.jpg" alt="商品主視覺 4" loading="lazy" />
-          <img src="images/visual-ecom/07.jpg" alt="商品主視覺 5" loading="lazy" />
-          <img src="images/visual-ecom/12.jpg" alt="商品主視覺 6" loading="lazy" />
+          <img src="images/visual/kv/01.jpg" alt="商品主視覺 1" loading="lazy" />
+          <img src="images/visual/kv/02.jpg" alt="商品主視覺 2" loading="lazy" />
+          <img src="images/visual/kv/03.jpg" alt="商品主視覺 3" loading="lazy" />
+          <img src="images/visual/kv/04.jpg" alt="商品主視覺 4" loading="lazy" />
+          <img src="images/visual/kv/05.jpg" alt="商品主視覺 5" loading="lazy" />
+          <img src="images/visual/kv/06.jpg" alt="商品主視覺 6" loading="lazy" />
         </div>
       </article>
 
@@ -2216,21 +2243,25 @@
           </div>
         </div>
         <div class="vm vm-masonry c4">
-          <img src="images/visual-social/01.jpg" alt="社群圖文 1" loading="lazy" />
-          <img src="images/visual-social/02.jpg" alt="社群圖文 2" loading="lazy" />
-          <img src="images/visual-social/03.jpg" alt="社群圖文 3" loading="lazy" />
-          <img src="images/visual-social/04.jpg" alt="社群圖文 4" loading="lazy" />
-          <img src="images/visual-social/05.jpg" alt="社群圖文 5" loading="lazy" />
-          <img src="images/visual-social/06.jpg" alt="社群圖文 6" loading="lazy" />
-          <img src="images/visual-social/07.jpg" alt="社群圖文 7" loading="lazy" />
-          <img src="images/visual-social/08.jpg" alt="能源管理 × 碳盤查 CBAM 1" loading="lazy" />
-          <img src="images/visual-social/09.jpg" alt="能源管理 × 碳盤查 CBAM 2" loading="lazy" />
-          <img src="images/visual-social/10.jpg" alt="能源管理 × 碳盤查 CBAM 3" loading="lazy" />
-          <img src="images/visual-social/11.jpg" alt="中小型醫材代理 1" loading="lazy" />
-          <img src="images/visual-social/12.jpg" alt="中小型醫材代理 2" loading="lazy" />
-        </div>
-        <div class="vm vm-cols2" style="margin-top:14px;">
-          <img class="span2" src="images/visual-social/13.jpg" alt="AI 實作體驗課程橫幅" loading="lazy" />
+          <img src="images/visual/social/01.jpg" alt="社群圖文 1" loading="lazy" />
+          <img src="images/visual/social/02.jpg" alt="社群圖文 2" loading="lazy" />
+          <img src="images/visual/social/03.jpg" alt="社群圖文 3" loading="lazy" />
+          <img src="images/visual/social/04.jpg" alt="社群圖文 4" loading="lazy" />
+          <img src="images/visual/social/05.jpg" alt="社群圖文 5" loading="lazy" />
+          <img src="images/visual/social/06.jpg" alt="社群圖文 6" loading="lazy" />
+          <img src="images/visual/social/07.jpg" alt="社群圖文 7" loading="lazy" />
+          <img src="images/visual/social/08.jpg" alt="能源管理 × 碳盤查 CBAM 1" loading="lazy" />
+          <img src="images/visual/social/09.jpg" alt="能源管理 × 碳盤查 CBAM 2" loading="lazy" />
+          <img src="images/visual/social/10.jpg" alt="能源管理 × 碳盤查 CBAM 3" loading="lazy" />
+          <img src="images/visual/social/11.jpg" alt="中小型醫材代理 1" loading="lazy" />
+          <img src="images/visual/social/12.jpg" alt="中小型醫材代理 2" loading="lazy" />
+          <img src="images/visual/social/13.jpg" alt="AI 實作體驗課程" loading="lazy" />
+          <img src="images/visual/social/14.jpg" alt="社群圖文 14" loading="lazy" />
+          <img src="images/visual/social/15.jpg" alt="社群圖文 15" loading="lazy" />
+          <img src="images/visual/social/16.jpg" alt="社群圖文 16" loading="lazy" />
+          <img src="images/visual/social/17.jpg" alt="社群圖文 17" loading="lazy" />
+          <img src="images/visual/social/18.jpg" alt="社群圖文 18" loading="lazy" />
+          <img src="images/visual/social/19.jpg" alt="社群圖文 19" loading="lazy" />
         </div>
       </article>
 
@@ -2247,9 +2278,9 @@
           </div>
         </div>
         <div class="vm vm-scroll">
-          <div class="vm-frame"><img src="images/EDM/01.jpg" alt="EDM 1" loading="lazy" /></div>
-          <div class="vm-frame"><img src="images/EDM/02.png" alt="EDM 2" loading="lazy" /></div>
-          <div class="vm-frame"><img src="images/EDM/03.jpg" alt="EDM 3" loading="lazy" /></div>
+          <div class="vm-frame"><img src="images/visual/edm/01.jpg" alt="EDM 1" loading="lazy" /></div>
+          <div class="vm-frame"><img src="images/visual/edm/02.png" alt="EDM 2" loading="lazy" /></div>
+          <div class="vm-frame"><img src="images/visual/edm/03.jpg" alt="EDM 3" loading="lazy" /></div>
         </div>
         <p class="vm-hint">↕ 長版 EDM 可在框內捲動閱讀，點圖放大</p>
       </article>
@@ -2267,14 +2298,33 @@
           </div>
         </div>
         <div class="vm vm-masonry">
-          <img src="images/visual-ecom/10.jpg" alt="包裝設計 1" loading="lazy" />
-          <img src="images/visual-ecom/02.jpg" alt="包裝設計 2" loading="lazy" />
-          <img src="images/visual-ecom/11.jpg" alt="包裝設計 3" loading="lazy" />
-          <img src="images/visual-ecom/03.jpg" alt="包裝設計 4" loading="lazy" />
+          <img src="images/visual/packaging/01.jpg" alt="包裝設計 1" loading="lazy" />
+          <img src="images/visual/packaging/02.jpg" alt="包裝設計 2" loading="lazy" />
+          <img src="images/visual/packaging/03.jpg" alt="包裝設計 3" loading="lazy" />
+          <img src="images/visual/packaging/04.jpg" alt="包裝設計 4" loading="lazy" />
         </div>
       </article>
 
-      <p class="vm-hint vproj-soon reveal">攝影紀實 — 現場與旅途：作品整理中，將陸續收錄。</p>
+      <article class="vproj reveal" id="p-photo" data-cat="photo">
+        <div class="vproj-info">
+          <div>
+            <div class="vproj-cat">Photography</div>
+            <h3 class="vproj-title">攝影紀實 — 現場與旅途</h3>
+          </div>
+          <div>
+            <p class="vproj-desc">構圖、光線與氛圍，是平面設計的另一種肌肉。</p>
+            <div class="ux-tags"><span class="ux-tag">構圖</span><span class="ux-tag">光線</span><span class="ux-tag">紀實</span></div>
+          </div>
+        </div>
+        <div class="vm vm-masonry">
+          <img src="images/visual/photography/01.jpg" alt="攝影紀實 1" loading="lazy" />
+          <img src="images/visual/photography/02.jpg" alt="攝影紀實 2" loading="lazy" />
+          <img src="images/visual/photography/03.jpg" alt="攝影紀實 3" loading="lazy" />
+          <img src="images/visual/photography/04.jpg" alt="攝影紀實 4" loading="lazy" />
+          <img src="images/visual/photography/05.jpg" alt="攝影紀實 5" loading="lazy" />
+          <img src="images/visual/photography/06.jpg" alt="攝影紀實 6" loading="lazy" />
+        </div>
+      </article>
     </div>
   </section>
 
@@ -2288,7 +2338,7 @@
       <p class="section-note reveal">近三年把平面的根帶進數位——UI/UX 介面、RWD 網頁，並具備 HTML／CSS 切版能力。點擊可瀏覽各專案圖庫；完整案例與研究過程收錄於 UI/UX 版作品集。</p>
       <div class="works-grid">
         <div class="work-card reveal" data-cat="ux" onclick="openGallery('erp07',0)">
-          <div class="work-thumb t-navy" style="background-image:url(images/20261109/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
+          <div class="work-thumb t-navy" style="background-image:url(images/ux/erp07/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
           <div class="work-body">
             <div class="work-cat">Landing Page / AI 協作</div>
             <div class="work-title">鼎新 ERP 選型推廣頁 — 依企業規模找到起點</div>
@@ -2301,7 +2351,7 @@
           </div>
         </div>
         <div class="work-card reveal" data-cat="ux" onclick="openGallery('b2b',0)">
-          <div class="work-thumb t-olive" style="background-image:url(images/b2b/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
+          <div class="work-thumb t-olive" style="background-image:url(images/ux/b2b/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
           <div class="work-body">
             <div class="work-cat">B2B Website</div>
             <div class="work-title">官網重構 — 數據驅動的 B2B 架構轉型</div>
@@ -2314,7 +2364,7 @@
           </div>
         </div>
         <div class="work-card reveal" data-cat="ux" onclick="openGallery('agentexp',0)">
-          <div class="work-thumb t-indigo" style="background-image:url(images/agentexp/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
+          <div class="work-thumb t-indigo" style="background-image:url(images/ux/agentexp/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
           <div class="work-body">
             <div class="work-cat">Web Redesign / Experience</div>
             <div class="work-title">網頁翻新 — AI Agent 體驗中心</div>
@@ -2327,7 +2377,7 @@
           </div>
         </div>
         <div class="work-card reveal" data-cat="ux" onclick="openGallery('w433',0)">
-          <div class="work-thumb t-teal" style="background-image:url(images/w433/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
+          <div class="work-thumb t-teal" style="background-image:url(images/ux/w433/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
           <div class="work-body">
             <div class="work-cat">Industrial HMI</div>
             <div class="work-title">中鋼 W433 球化場 HMI</div>
@@ -2340,7 +2390,7 @@
           </div>
         </div>
         <div class="work-card reveal" data-cat="ux" onclick="openGallery('w11',0)">
-          <div class="work-thumb t-forest" style="background-image:url(images/w11/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
+          <div class="work-thumb t-forest" style="background-image:url(images/ux/w11/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
           <div class="work-body">
             <div class="work-cat">Industrial HMI</div>
             <div class="work-title">中鋼 W11 生產資訊系統 HMI</div>
@@ -2353,7 +2403,7 @@
           </div>
         </div>
         <div class="work-card reveal" data-cat="ux" onclick="openGallery('hongxin',0)">
-          <div class="work-thumb t-rose" style="background-image:url(images/hongxin/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
+          <div class="work-thumb t-rose" style="background-image:url(images/ux/hongxin/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
           <div class="work-body">
             <div class="work-cat">E-Commerce</div>
             <div class="work-title">弘信生醫 — 多品牌美妝電商架構重組</div>
@@ -2366,7 +2416,7 @@
           </div>
         </div>
         <div class="work-card reveal" data-cat="ux" onclick="openGallery('yisen',0)">
-          <div class="work-thumb t-warm" style="background-image:url(images/yisen/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
+          <div class="work-thumb t-warm" style="background-image:url(images/ux/yisen/cover.jpg);background-size:cover;background-position:center top;"><div class="work-overlay"><span class="work-overlay-text">查看作品</span><span class="work-overlay-sub">點擊瀏覽圖庫</span></div></div>
           <div class="work-body">
             <div class="work-cat">Brand + UIUX</div>
             <div class="work-title">永昇冷凍食品 — 壹然品牌設計</div>
@@ -2566,7 +2616,7 @@
   </div>
 
   <script>
-    const GAL = {"erp07": ["images/20261109/gallery-01.jpg"], "catalog": ["images/travel-catalog/01-1.jpg", "images/travel-catalog/01-2.jpg", "images/travel-catalog/01-3.jpg", "images/travel-catalog/01-4.jpg", "images/travel-catalog/02-1.jpg", "images/travel-catalog/02-2.jpg", "images/travel-catalog/02-3.jpg", "images/travel-catalog/02-4.jpg", "images/travel-catalog/03-1.jpg", "images/travel-catalog/03-2.jpg", "images/travel-catalog/03-3.jpg", "images/travel-catalog/04-1.jpg", "images/travel-catalog/04-2.jpg", "images/travel-catalog/04-3.jpg", "images/travel-catalog/04-4.jpg", "images/travel-catalog/05-1.jpg", "images/travel-catalog/05-2.jpg", "images/travel-catalog/05-3.jpg", "images/travel-catalog/05-4.jpg", "images/travel-catalog/06-1.jpg", "images/travel-catalog/06-2.jpg", "images/travel-catalog/06-3.jpg", "images/travel-catalog/06-4.jpg", "images/travel-catalog/06-5.jpg"], "tvdm": ["images/travel-dm/07-1.jpg", "images/travel-dm/07-2.jpg", "images/travel-dm/07-3.jpg", "images/travel-dm/07-4.jpg", "images/travel-dm/08-1.jpg", "images/travel-dm/08-2.jpg", "images/travel-dm/08-3.jpg", "images/travel-dm/08-4.jpg", "images/travel-dm/09-1.jpg", "images/travel-dm/09-2.jpg", "images/travel-dm/09-3.jpg", "images/travel-dm/09-4.jpg", "images/travel-dm/10-1.jpg", "images/travel-dm/10-2.jpg", "images/travel-dm/10-3.jpg", "images/travel-dm/10-4.jpg", "images/visual-travel/11.jpg"], "kv": ["images/visual-ecom/01.jpg", "images/visual-ecom/04.jpg", "images/visual-ecom/05.jpg", "images/visual-ecom/06.jpg", "images/visual-ecom/07.jpg", "images/visual-ecom/12.jpg"], "dm": ["images/visual-ecom/08.jpg", "images/visual-ecom/09.jpg"], "pkg": ["images/visual-ecom/10.jpg", "images/visual-ecom/11.jpg", "images/visual-ecom/02.jpg", "images/visual-ecom/03.jpg"], "social": ["images/visual-social/01.jpg", "images/visual-social/02.jpg", "images/visual-social/03.jpg", "images/visual-social/04.jpg", "images/visual-social/05.jpg", "images/visual-social/06.jpg", "images/visual-social/07.jpg", "images/visual-social/08.jpg", "images/visual-social/09.jpg", "images/visual-social/10.jpg", "images/visual-social/11.jpg", "images/visual-social/12.jpg", "images/visual-social/13.jpg"], "edm": ["images/EDM/01.jpg", "images/EDM/02.png", "images/EDM/03.jpg"], "photo": ["images/photography/01.jpg", "images/photography/02.jpg", "images/photography/03.jpg", "images/photography/04.jpg", "images/photography/05.jpg", "images/photography/06.jpg"], "b2b": ["images/b2b/cover.jpg", "images/b2b/gallery-01.jpg"], "agentexp": ["images/agentexp/cover.jpg", "images/agentexp/gallery-01.jpg", "images/agentexp/gallery-02.jpg", "images/agentexp/gallery-03.jpg", "images/agentexp/gallery-04.jpg", "images/agentexp/gallery-05.jpg", "images/agentexp/gallery-06.jpg", "images/agentexp/gallery-07.jpg"], "w433": ["images/w433/cover.jpg", "images/w433/gallery-01.jpg", "images/w433/gallery-02.jpg", "images/w433/gallery-03.jpg", "images/w433/gallery-04.jpg", "images/w433/gallery-05.jpg", "images/w433/gallery-06.jpg", "images/w433/gallery-07.jpg", "images/w433/gallery-08.jpg", "images/w433/gallery-09.jpg", "images/w433/gallery-10.jpg", "images/w433/gallery-11.jpg", "images/w433/gallery-12.jpg"], "w11": ["images/w11/cover.jpg", "images/w11/gallery-01.jpg", "images/w11/gallery-02.jpg"], "hongxin": ["images/hongxin/cover.jpg", "images/hongxin/gallery-01.jpg", "images/hongxin/gallery-02.jpg", "images/hongxin/gallery-03.jpg", "images/hongxin/gallery-04.jpg", "images/hongxin/gallery-05.jpg"], "yisen": ["images/yisen/cover.jpg", "images/yisen/gallery-01.jpg", "images/yisen/gallery-02.jpg", "images/yisen/gallery-03.jpg"]};
+    const GAL = {"erp07": ["images/ux/erp07/01.jpg"], "catalog": ["images/visual/travel-catalog/kansai-01.jpg", "images/visual/travel-catalog/kansai-02.jpg", "images/visual/travel-catalog/kansai-03.jpg", "images/visual/travel-catalog/hubei-sakura-01.jpg", "images/visual/travel-catalog/hubei-sakura-02.jpg", "images/visual/travel-catalog/hubei-sakura-03.jpg", "images/visual/travel-catalog/hubei-sakura-04.jpg", "images/visual/travel-catalog/beijing-01.jpg", "images/visual/travel-catalog/beijing-02.jpg", "images/visual/travel-catalog/beijing-03.jpg", "images/visual/travel-catalog/beijing-04.jpg", "images/visual/travel-catalog/anpanman-01.jpg", "images/visual/travel-catalog/anpanman-02.jpg", "images/visual/travel-catalog/anpanman-03.jpg", "images/visual/travel-catalog/anpanman-04.jpg", "images/visual/travel-catalog/anpanman-05.jpg", "images/visual/travel-catalog/jiangxi-01.jpg", "images/visual/travel-catalog/jiangxi-02.jpg", "images/visual/travel-catalog/jiangxi-03.jpg", "images/visual/travel-catalog/jiangnan-water-01.jpg", "images/visual/travel-catalog/jiangnan-water-02.jpg"], "tvdm": ["images/visual/travel-dm/kinmen-01.jpg", "images/visual/travel-dm/penghu-01.jpg", "images/visual/travel-dm/jiangnan-rapeseed-01.jpg", "images/visual/travel-dm/yunnan-01.jpg", "images/visual/travel-dm/xinjiang-01.jpg", "images/visual/travel-dm/jiangnan-peach-01.jpg", "images/visual/travel-dm/hubei-ginkgo-01.jpg", "images/visual/travel-dm/wuzhen-01.jpg", "images/visual/travel-dm/fujian-01.jpg", "images/visual/travel-dm/jiangnan-sakura-01.jpg", "images/visual/travel-dm/hubei-sakura-01.jpg", "images/visual/travel-dm/banner-01.jpg"], "kv": ["images/visual/kv/01.jpg", "images/visual/kv/04.jpg", "images/visual/kv/03.jpg", "images/visual/kv/02.jpg", "images/visual/kv/05.jpg", "images/visual/kv/06.jpg"], "dm": ["images/visual/promo-dm/01.jpg", "images/visual/promo-dm/02.jpg"], "pkg": ["images/visual/packaging/01.jpg", "images/visual/packaging/03.jpg", "images/visual/packaging/02.jpg", "images/visual/packaging/04.jpg"], "social": ["images/visual/social/01.jpg", "images/visual/social/02.jpg", "images/visual/social/03.jpg", "images/visual/social/04.jpg", "images/visual/social/05.jpg", "images/visual/social/06.jpg", "images/visual/social/07.jpg", "images/visual/social/08.jpg", "images/visual/social/09.jpg", "images/visual/social/10.jpg", "images/visual/social/11.jpg", "images/visual/social/12.jpg", "images/visual/social/13.jpg"], "edm": ["images/visual/edm/01.jpg", "images/visual/edm/02.png", "images/visual/edm/03.jpg"], "b2b": ["images/ux/b2b/cover.jpg", "images/ux/b2b/01.jpg"], "agentexp": ["images/ux/agentexp/cover.jpg", "images/ux/agentexp/01.jpg", "images/ux/agentexp/02.jpg", "images/ux/agentexp/03.jpg", "images/ux/agentexp/04.jpg", "images/ux/agentexp/05.jpg", "images/ux/agentexp/06.jpg", "images/ux/agentexp/07.jpg"], "w433": ["images/ux/w433/cover.jpg", "images/ux/w433/01.jpg", "images/ux/w433/02.jpg", "images/ux/w433/03.jpg", "images/ux/w433/04.jpg", "images/ux/w433/05.jpg", "images/ux/w433/06.jpg", "images/ux/w433/07.jpg", "images/ux/w433/08.jpg", "images/ux/w433/09.jpg", "images/ux/w433/10.jpg", "images/ux/w433/11.jpg", "images/ux/w433/12.jpg"], "w11": ["images/ux/w11/cover.jpg", "images/ux/w11/01.jpg", "images/ux/w11/02.jpg"], "hongxin": ["images/ux/hongxin/cover.jpg", "images/ux/hongxin/01.jpg", "images/ux/hongxin/02.jpg", "images/ux/hongxin/03.jpg", "images/ux/hongxin/04.jpg", "images/ux/hongxin/05.jpg"], "yisen": ["images/ux/yisen/cover.jpg", "images/ux/yisen/01.jpg", "images/ux/yisen/02.jpg", "images/ux/yisen/03.jpg"]};
     let _g='', _i=0;
     // 尚未上傳的圖片 → 顯示「準備中」占位，不出現破圖
     const _PH = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440"><rect width="100%" height="100%" fill="#eef1ec"/><text x="50%" y="50%" font-family="monospace" font-size="22" fill="#6b8f76" text-anchor="middle" dominant-baseline="middle">圖片準備中 · Coming soon</text></svg>');
@@ -2603,12 +2653,29 @@
       });
     }
 
+    // 型錄：點縮圖 → 翻閱該本完整內頁（data-gal 對應下列圖組）
+    (function(){
+      const p = 'images/visual/travel-catalog/';
+      const pages = (name, n) => Array.from({length:n}, (_, i) => p + name + '-' + String(i+1).padStart(2,'0') + '.jpg');
+      GAL['cat-jiangnan-maple'] = pages('jiangnan-maple', 4);
+      GAL['cat-qingcheng']     = pages('qingcheng', 4);
+      GAL['cat-kansai']        = pages('kansai', 3);
+      GAL['cat-hubei']         = pages('hubei-sakura', 4);
+      GAL['cat-beijing']       = pages('beijing', 4);
+      GAL['cat-anpanman']      = pages('anpanman', 5);
+      GAL['cat-jiangxi']       = pages('jiangxi', 3);
+      GAL['cat-jiangnan-water'] = pages('jiangnan-water', 2);
+    })();
+
     // 平面作品：點頁面上的圖 → 以同一專案的圖組開燈箱
     document.querySelectorAll('#works-visual .vproj').forEach(p=>{
       const key = 'inline-' + p.id;
       const imgs = [...p.querySelectorAll('.vm img')];
       GAL[key] = imgs.map(im=>im.getAttribute('src'));
-      imgs.forEach((im,i)=>im.addEventListener('click',()=>openGallery(key,i)));
+      imgs.forEach((im,i)=>im.addEventListener('click',()=>{
+        const g = im.dataset.gal;
+        if (g && GAL[g]) openGallery(g,0); else openGallery(key,i);
+      }));
     });
 
     // cursor
